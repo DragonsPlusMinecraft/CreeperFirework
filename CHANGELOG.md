@@ -1,8 +1,5 @@
 ## Creeper Firework 3.0.0
 
 ### Compatibility
-* Add Minecraft 26.3 support
-
-### Fix
-* Fix creeper does not spawn EffectsCloud properly
+* Add Minecraft 26.4.1 support for Fabric and NeoForge
 

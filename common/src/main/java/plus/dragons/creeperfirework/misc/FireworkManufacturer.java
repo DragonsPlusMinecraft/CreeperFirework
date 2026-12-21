@@ -35,10 +35,11 @@ public class FireworkManufacturer {
         // Generate Color From DyeColor
         // Maximum is 8 dyes for a firework star
         int dyeCount = RNG.nextInt(8) + 1;
+        DyeColor[] dyes = DyeColor.values();
         for (int i = 0; i < dyeCount; i++)
-            colors.add(DyeColor.values()[RNG.nextInt(DyeColor.values().length)].getFireworkColor());
+            colors.add(FireworkExplosion.defaultFireworkTint(dyes[RNG.nextInt(dyes.length)]));
         for (int i = 0; i < dyeCount; i++)
-            fadeColors.add(DyeColor.values()[RNG.nextInt(DyeColor.values().length)].getFireworkColor());
+            fadeColors.add(FireworkExplosion.defaultFireworkTint(dyes[RNG.nextInt(dyes.length)]));
 
         return Pair.of(colors,fadeColors);
     }
